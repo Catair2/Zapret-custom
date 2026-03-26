@@ -48,5 +48,3 @@ localizeapi.com
 ggst-game.guiltygear.com
 guiltygear.com
 arcsystemworks.com
-ggst.arcsystemworks.com
-gamelift.amazonaws.com
