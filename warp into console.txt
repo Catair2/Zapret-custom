@@ -1,0 +1,2 @@
+warp-cli tunnel protocol set MASQUE
+warp-cli debug connectivity-check disable
