@@ -1,4 +1,4 @@
-# Osu
+﻿# Osu
 # 77.223.98.115 spectator.osu.ppy.sh m1.ppy.sh m2.ppy.sh m3.ppy.sh bm11.osu.ppy.sh bm14.osu.ppy.sh
 #beatmap servers
 2.58.104.1 bm4.ppy.sh
@@ -25,13 +25,6 @@
 #lazer multi
 77.223.98.115 spectator.ppy.sh
 # End of osu
-
-# Arknights
-47.88.128.3 yostar-oversea-launcher-logging.ap-southeast-1.log.aliyuncs.com
-47.253.46.37 api-launcher-en.yo-star.com
-104.18.6.164 launcher-pkg-ark-en.yo-star.com
-# End of arknights
-
 
 149.154.167.220 zws4.web.telegram.org
 149.154.167.220 vesta.web.telegram.org
