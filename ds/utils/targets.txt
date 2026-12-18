@@ -27,14 +27,8 @@ GoogleGstatic         = "https://www.gstatic.com"
 CloudflareWeb         = "https://www.cloudflare.com"
 CloudflareCDN         = "https://cdnjs.cloudflare.com"
 
-Warp = "cloudflarecp.com"
-Warp = "warp.plus"
-Warp = "cloudflareaccess.com"
-Warp = "cloudflare.net"
-
 ### Public DNS (PING-only)
 CloudflareDNS1111     = "PING:1.1.1.1"
 CloudflareDNS1001     = "PING:1.0.0.1"
 GoogleDNS8888         = "PING:8.8.8.8"
 GoogleDNS8844         = "PING:8.8.4.4"
-Quad9DNS9999          = "PING:9.9.9.9"

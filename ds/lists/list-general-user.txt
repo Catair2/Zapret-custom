@@ -1,1 +1,10 @@
-domain.example.abc
+ggst-game.guiltygear.com
+api.epicgames.dev
+prod-match-ggst-game.guiltygear.com
+event-log-api-data-platform-data-lake-prod.gryphline.com
+beyond.hg-cdn.com
+launcher.gryphline.com
+gl-utils-public.hg-cdn.com
+game-config.gryphline.com
+as.gryphline.com
+

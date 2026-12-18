@@ -1,3 +1,38 @@
+# Osu
+# 77.223.98.115 spectator.osu.ppy.sh m1.ppy.sh m2.ppy.sh m3.ppy.sh bm11.osu.ppy.sh bm14.osu.ppy.sh
+#beatmap servers
+2.58.104.1 bm4.ppy.sh
+2.58.104.2 bm5.ppy.sh
+2.58.104.3 bm6.ppy.sh
+2.58.104.4 bm7.ppy.sh
+2.58.104.5 bm10.ppy.sh
+2.58.104.6 bm11.ppy.sh
+#game updates
+2.58.104.7 m1.ppy.sh
+2.58.104.8 m2.ppy.sh
+2.58.104.9 m3.ppy.sh
+#others
+2.58.104.11 notify.ppy.sh
+2.58.104.12 assets.ppy.sh
+2.58.104.13 a.ppy.sh
+2.58.104.14 b.ppy.sh
+2.58.104.15 c.ppy.sh
+2.58.104.16 i.ppy.sh
+2.58.104.17 s.ppy.sh
+2.58.104.18 auth.ppy.sh
+2.58.104.19 sentry.ppy.sh
+2.58.104.20 auth-files.ppy.sh
+#lazer multi
+77.223.98.115 spectator.ppy.sh
+# End of osu
+
+# Arknights
+47.88.128.3 yostar-oversea-launcher-logging.ap-southeast-1.log.aliyuncs.com
+47.253.46.37 api-launcher-en.yo-star.com
+104.18.6.164 launcher-pkg-ark-en.yo-star.com
+# End of arknights
+
+
 149.154.167.220 zws4.web.telegram.org
 149.154.167.220 vesta.web.telegram.org
 149.154.167.220 vesta-1.web.telegram.org
@@ -20,547 +55,9 @@
 149.154.167.220 zws2-1.web.telegram.org
 149.154.167.220 zws2.web.telegram.org
 149.154.167.220 zws4-1.web.telegram.org
-
-# Взято с - https://lolz.live/threads/7884871/
-
-### dns.malw.link: hosts file
-# Последнее обновление: 22 декабря 2025
 
 # Немного про инсту - да, снова костыль, но хотя-бы быстро работает. А вообще можно банально вхуярить перенаправление IP в роутер если он прошит, и тогда инста будет доступна не только на одном компе - 
 # iptables -t nat -A PREROUTING -d 31.13.72.174 -j DNAT --to-destination 31.13.72.172
-
-# Telegram Web
-149.154.167.220 telegram.me
-149.154.167.220 telegram.dog
-149.154.167.220 telegram.space
-149.154.167.220 telesco.pe
-149.154.167.220 tg.dev
-149.154.167.220 telegram.org
-149.154.167.220 t.me
-149.154.167.220 api.telegram.org
-149.154.167.220 td.telegram.org
-149.154.167.220 web.telegram.org
-
-149.154.167.220 pluto.web.telegram.org
-149.154.167.220 pluto-1.web.telegram.org
-149.154.167.220 flora.web.telegram.org
-149.154.167.220 flora-1.web.telegram.org
-149.154.167.220 venus.web.telegram.org
-149.154.167.220 venus-1.web.telegram.org
-149.154.167.220 vesta.web.telegram.org
-149.154.167.220 vesta-1.web.telegram.org
-149.154.167.220 aurora.web.telegram.org
-149.154.167.220 aurora-1.web.telegram.org
-
-149.154.167.220 kws1.web.telegram.org
-149.154.167.220 kws1-1.web.telegram.org
-149.154.167.220 kws2.web.telegram.org
-149.154.167.220 kws2-1.web.telegram.org
-149.154.167.220 kws4.web.telegram.org
-149.154.167.220 kws4-1.web.telegram.org
-149.154.167.220 kws5.web.telegram.org
-149.154.167.220 kws5-1.web.telegram.org
-
-149.154.167.220 zws1.web.telegram.org
-149.154.167.220 zws1-1.web.telegram.org
-149.154.167.220 zws2.web.telegram.org
-149.154.167.220 zws2-1.web.telegram.org
-149.154.167.220 zws4.web.telegram.org
-149.154.167.220 zws4-1.web.telegram.org
-149.154.167.220 zws5.web.telegram.org
-149.154.167.220 zws5-1.web.telegram.org
-
-
-# Other  (замены + добавления из первого)
-157.240.245.174 instagram.com
-157.240.245.174 www.instagram.com
-157.240.245.174 b.i.instagram.com
-157.240.245.174 z-p42-chat-e2ee-ig.facebook.com
-157.240.245.174 help.instagram.com
-
-52.223.13.41 tracker.openbittorrent.com
-185.31.40.18 test.dns.malw.link
-130.255.77.28 ntc.party
-2a02:e00:ffec:4b8::1 ntc.party
-
-45.155.204.190 controlplane.tailscale.com
-95.182.120.241 controlplane.tailscale.com
-
-# rutor (полная замена/добавление из первого)
-172.64.32.155 rutor.info
-172.64.33.219 rutor.info
-173.245.58.155 rutor.info
-173.245.59.219 rutor.info
-
-172.64.32.155 rutor.is
-172.64.33.219 rutor.is
-173.245.58.155 rutor.is
-173.245.59.219 rutor.is
-
-172.64.33.155 d.rutor.info
-172.64.33.155 d.rutor.is
-
-
-# OpenAI  (полная замена из первого для совпадающих хостов + добавления из первого)
-45.155.204.190 chatgpt.com
-95.182.120.241 chatgpt.com
-45.155.204.190 www.chatgpt.com
-95.182.120.241 www.chatgpt.com
-45.155.204.190 ab.chatgpt.com
-95.182.120.241 ab.chatgpt.com
-
-45.155.204.190 chat.openai.com
-95.182.120.241 chat.openai.com
-45.155.204.190 android.chat.openai.com
-95.182.120.241 android.chat.openai.com
-45.155.204.190 ios.chat.openai.com
-95.182.120.241 ios.chat.openai.com
-45.155.204.190 tcr9i.chat.openai.com
-95.182.120.241 tcr9i.chat.openai.com
-45.155.204.190 webrtc.chatgpt.com
-95.182.120.241 webrtc.chatgpt.com
-
-45.155.204.190 api.openai.com
-95.182.120.241 api.openai.com
-45.155.204.190 platform.openai.com
-95.182.120.241 platform.openai.com
-45.155.204.190 platform.api.openai.com
-95.182.120.241 platform.api.openai.com
-45.155.204.190 operator.chatgpt.com
-95.182.120.241 operator.chatgpt.com
-
-45.155.204.190 auth.openai.com
-95.182.120.241 auth.openai.com
-45.155.204.190 auth0.openai.com
-95.182.120.241 auth0.openai.com
-
-45.155.204.190 cdn.auth0.com
-95.182.120.241 cdn.auth0.com
-45.155.204.190 cdn.oaistatic.com
-95.182.120.241 cdn.oaistatic.com
-45.155.204.190 files.oaiusercontent.com
-95.182.120.241 files.oaiusercontent.com
-
-45.155.204.190 sora.chatgpt.com
-95.182.120.241 sora.chatgpt.com
-45.155.204.190 sora.com
-95.182.120.241 sora.com
-45.155.204.190 videos.openai.com
-95.182.120.241 videos.openai.com
-
-# (доп. из первого — часто нужное)
-45.155.204.190 openai.com
-95.182.120.241 openai.com
-45.155.204.190 www.openai.com
-95.182.120.241 www.openai.com
-45.155.204.190 help.openai.com
-95.182.120.241 help.openai.com
-45.155.204.190 community.openai.com
-95.182.120.241 community.openai.com
-45.155.204.190 blog.openai.com
-95.182.120.241 blog.openai.com
-45.155.204.190 cdn.openai.com
-95.182.120.241 cdn.openai.com
-45.155.204.190 oaistatic.com
-95.182.120.241 oaistatic.com
-
-
-# Google  (замены из первого)
-185.87.51.182 gemini.google.com
-185.87.51.182 aistudio.google.com
-185.87.51.182 generativelanguage.googleapis.com
-185.87.51.182 aitestkitchen.withgoogle.com
-185.87.51.182 aisandbox-pa.googleapis.com
-185.87.51.182 webchannel-alkalimakersuite-pa.clients6.google.com
-185.87.51.182 alkalimakersuite-pa.clients6.google.com
-185.87.51.182 assistant-s3-pa.googleapis.com
-185.87.51.182 proactivebackend-pa.googleapis.com
-185.87.51.182 robinfrontend-pa.googleapis.com
-185.87.51.182 o.pki.goog
-185.87.51.182 labs.google
-185.87.51.182 notebooklm.google.com
-185.87.51.182 jules.google.com
-185.87.51.182 stitch.withgoogle.com
-
-
-# Microsoft  (замены из первого)
-45.155.204.190 copilot.microsoft.com
-95.182.120.241 copilot.microsoft.com
-45.155.204.190 sydney.bing.com
-95.182.120.241 sydney.bing.com
-45.155.204.190 edgeservices.bing.com
-95.182.120.241 edgeservices.bing.com
-45.155.204.190 rewards.bing.com
-95.182.120.241 rewards.bing.com
-45.155.204.190 xsts.auth.xboxlive.com
-95.182.120.241 xsts.auth.xboxlive.com
-45.155.204.190 xgpuwebf2p.gssv-play-prod.xboxlive.com
-95.182.120.241 xgpuwebf2p.gssv-play-prod.xboxlive.com
-45.155.204.190 xgpuweb.gssv-play-prod.xboxlive.com
-95.182.120.241 xgpuweb.gssv-play-prod.xboxlive.com
-
-
-# Spotify  (замены из первого + добавления из первого)
-45.155.204.190 api.spotify.com
-95.182.120.241 api.spotify.com
-45.155.204.190 login5.spotify.com
-95.182.120.241 login5.spotify.com
-45.155.204.190 encore.scdn.co
-95.182.120.241 encore.scdn.co
-45.155.204.190 gew1-spclient.spotify.com
-95.182.120.241 gew1-spclient.spotify.com
-45.155.204.190 spclient.wg.spotify.com
-95.182.120.241 spclient.wg.spotify.com
-45.155.204.190 api-partner.spotify.com
-95.182.120.241 api-partner.spotify.com
-45.155.204.190 aet.spotify.com
-95.182.120.241 aet.spotify.com
-45.155.204.190 www.spotify.com
-95.182.120.241 www.spotify.com
-45.155.204.190 accounts.spotify.com
-95.182.120.241 accounts.spotify.com
-45.155.204.190 open.spotify.com
-95.182.120.241 open.spotify.com
-45.155.204.190 accounts.scdn.co
-95.182.120.241 accounts.scdn.co
-45.155.204.190 gew1-dealer.spotify.com
-95.182.120.241 gew1-dealer.spotify.com
-45.155.204.190 open-exp.spotifycdn.com
-95.182.120.241 open-exp.spotifycdn.com
-45.155.204.190 www-growth.scdn.co
-95.182.120.241 www-growth.scdn.co
-
-
-# GitHub Copilot (в первом нет — оставлено как было)
-144.31.14.104 api.github.com
-144.31.14.104 api.individual.githubcopilot.com
-144.31.14.104 proxy.individual.githubcopilot.com
-
-
-# JetBrains  (замены из первого)
-45.155.204.190 datalore.jetbrains.com
-95.182.120.241 datalore.jetbrains.com
-45.155.204.190 plugins.jetbrains.com
-95.182.120.241 plugins.jetbrains.com
-45.155.204.190 download-cdn.jetbrains.com
-95.182.120.241 download-cdn.jetbrains.com
-45.155.204.190 api.jetbrains.ai
-95.182.120.241 api.jetbrains.ai
-45.155.204.190 account.jetbrains.com
-95.182.120.241 account.jetbrains.com
-
-
-# ElevenLabs  (замены из первого)
-45.155.204.190 elevenlabs.io
-95.182.120.241 elevenlabs.io
-45.155.204.190 api.us.elevenlabs.io
-95.182.120.241 api.us.elevenlabs.io
-45.155.204.190 elevenreader.io
-95.182.120.241 elevenreader.io
-45.155.204.190 api.elevenlabs.io
-95.182.120.241 api.elevenlabs.io
-45.155.204.190 help.elevenlabs.io
-95.182.120.241 help.elevenlabs.io
-
-
-# Grok  (замены из первого)
-45.155.204.190 grok.com
-95.182.120.241 grok.com
-45.155.204.190 accounts.x.ai
-95.182.120.241 accounts.x.ai
-45.155.204.190 assets.grok.com
-95.182.120.241 assets.grok.com
-
-
-# Tidal (в первом нет — оставлено как было)
-185.87.51.182 api.tidal.com
-185.87.51.182 listen.tidal.com
-185.87.51.182 login.tidal.com
-185.87.51.182 auth.tidal.com
-185.87.51.182 link.tidal.com
-185.87.51.182 dd.tidal.com
-185.87.51.182 resources.tidal.com
-185.87.51.182 images.tidal.com
-185.87.51.182 fsu.fa.tidal.com
-
-# onetrust / squareup (замены из первого для совпадающих)
-45.155.204.190 geolocation.onetrust.com
-95.182.120.241 geolocation.onetrust.com
-45.155.204.190 api.squareup.com
-95.182.120.241 api.squareup.com
-45.155.204.190 api-global.squareup.com
-95.182.120.241 api-global.squareup.com
-
-
-# Supercell (замены из первого для совпадающих)
-144.31.14.104 cdn.id.supercell.com
-144.31.14.104 security.id.supercell.com
-144.31.14.104 accounts.supercell.com
-144.31.14.104 clashofclans.inbox.supercell.com
-144.31.14.104 game-assets.brawlstarsgame.com
-144.31.14.104 store.supercell.com
-
-45.155.204.190 game-assets.clashroyaleapp.com
-95.182.120.241 game-assets.clashroyaleapp.com
-45.155.204.190 game-assets.clashofclans.com
-95.182.120.241 game-assets.clashofclans.com
-
-# (домены игр — из первого)
-31.7.60.154 game.clashroyaleapp.com
-31.7.60.155 gamea.clashofclans.com
-179.43.148.133 game.brawlstarsgame.com
-31.7.60.156 game.squadbustersgame.com
-31.7.60.157 game.mocogame.com
-
-
-# DeepL  (замены из первого)
-45.155.204.190 deepl.com
-95.182.120.241 deepl.com
-45.155.204.190 www.deepl.com
-95.182.120.241 www.deepl.com
-45.155.204.190 login-wall.deepl.com
-95.182.120.241 login-wall.deepl.com
-45.155.204.190 w.deepl.com
-95.182.120.241 w.deepl.com
-45.155.204.190 s.deepl.com
-95.182.120.241 s.deepl.com
-45.155.204.190 dict.deepl.com
-95.182.120.241 dict.deepl.com
-45.155.204.190 ita-free.www.deepl.com
-95.182.120.241 ita-free.www.deepl.com
-45.155.204.190 write-free.www.deepl.com
-95.182.120.241 write-free.www.deepl.com
-45.155.204.190 experimentation.deepl.com
-95.182.120.241 experimentation.deepl.com
-45.155.204.190 experimentation-grpc.deepl.com
-95.182.120.241 experimentation-grpc.deepl.com
-45.155.204.190 ita-free.app.deepl.com
-95.182.120.241 ita-free.app.deepl.com
-45.155.204.190 shield.deepl.com
-95.182.120.241 shield.deepl.com
-45.155.204.190 ott.deepl.com
-95.182.120.241 ott.deepl.com
-45.155.204.190 api-free.deepl.com
-95.182.120.241 api-free.deepl.com
-45.155.204.190 backend.deepl.com
-95.182.120.241 backend.deepl.com
-45.155.204.190 clearance.deepl.com
-95.182.120.241 clearance.deepl.com
-45.155.204.190 errortracking.deepl.com
-95.182.120.241 errortracking.deepl.com
-45.155.204.190 auth.deepl.com
-95.182.120.241 auth.deepl.com
-45.155.204.190 oneshot-free.www.deepl.com
-95.182.120.241 oneshot-free.www.deepl.com
-45.155.204.190 checkout.www.deepl.com
-95.182.120.241 checkout.www.deepl.com
-45.155.204.190 gtm.deepl.com
-95.182.120.241 gtm.deepl.com
-
-
-# Deezer  (замены из первого)
-45.155.204.190 deezer.com
-95.182.120.241 deezer.com
-45.155.204.190 www.deezer.com
-95.182.120.241 www.deezer.com
-45.155.204.190 payment.deezer.com
-95.182.120.241 payment.deezer.com
-
-
-# Weather.com  (замены из первого)
-45.155.204.190 weather.com
-95.182.120.241 weather.com
-45.155.204.190 upsx.weather.com
-95.182.120.241 upsx.weather.com
-
-
-# Fitbit  (замены из первого)
-45.155.204.190 api.fitbit.com
-95.182.120.241 api.fitbit.com
-45.155.204.190 fitbit-pa.googleapis.com
-95.182.120.241 fitbit-pa.googleapis.com
-45.155.204.190 fitbitvestibuleshim-pa.googleapis.com
-95.182.120.241 fitbitvestibuleshim-pa.googleapis.com
-45.155.204.190 fitbit.google.com
-95.182.120.241 fitbit.google.com
-
-
-# Claude  (замены из первого для совпадающих)
-45.155.204.190 claude.ai
-95.182.120.241 claude.ai
-45.155.204.190 console.anthropic.com
-95.182.120.241 console.anthropic.com
-45.155.204.190 api.anthropic.com
-95.182.120.241 api.anthropic.com
-
-
-# Trae.ai  (замены из первого)
-45.155.204.190 trae-api-sg.mchost.guru
-95.182.120.241 trae-api-sg.mchost.guru
-45.155.204.190 api.trae.ai
-95.182.120.241 api.trae.ai
-45.155.204.190 api-sg-central.trae.ai
-95.182.120.241 api-sg-central.trae.ai
-45.155.204.190 api16-normal-alisg.mchost.guru
-95.182.120.241 api16-normal-alisg.mchost.guru
-
-
-# Linear.app  (замены из первого)
-45.155.204.190 linear.app
-95.182.120.241 linear.app
-45.155.204.190 client-api.linear.app
-95.182.120.241 client-api.linear.app
-45.155.204.190 static.linear.app
-95.182.120.241 static.linear.app
-45.155.204.190 constellation.linear.app
-95.182.120.241 constellation.linear.app
-45.155.204.190 uploads.linear.app
-95.182.120.241 uploads.linear.app
-45.155.204.190 public.linear.app
-95.182.120.241 public.linear.app
-45.155.204.190 s.linear.app
-95.182.120.241 s.linear.app
-
-
-# Windsurf  (замены из первого)
-45.155.204.190 windsurf.com
-95.182.120.241 windsurf.com
-45.155.204.190 codeium.com
-95.182.120.241 codeium.com
-45.155.204.190 server.codeium.com
-95.182.120.241 server.codeium.com
-45.155.204.190 web-backend.codeium.com
-95.182.120.241 web-backend.codeium.com
-45.155.204.190 unleash.codeium.com
-95.182.120.241 unleash.codeium.com
-45.155.204.190 inference.codeium.com
-95.182.120.241 inference.codeium.com
-45.155.204.190 windsurf-stable.codeium.com
-95.182.120.241 windsurf-stable.codeium.com
-45.155.204.190 windsurf-telemetry.codeium.com
-95.182.120.241 windsurf-telemetry.codeium.com
-45.155.204.190 marketplace.windsurf.com
-95.182.120.241 marketplace.windsurf.com
-
-
-# Manus  (замены из первого)
-45.155.204.190 manus.im
-95.182.120.241 manus.im
-45.155.204.190 api.manus.im
-95.182.120.241 api.manus.im
-
-
-# Notion  (замены из первого)
-45.155.204.190 www.notion.so
-95.182.120.241 www.notion.so
-45.155.204.190 calendar.notion.so
-95.182.120.241 calendar.notion.so
-
-
-# Canva  (замены из первого для совпадающих)
-45.155.204.190 content-management-files.canva.com
-95.182.120.241 content-management-files.canva.com
-45.155.204.190 static.canva.com
-95.182.120.241 static.canva.com
-# (добавлено из первого)
-45.155.204.190 canva.com
-95.182.120.241 canva.com
-45.155.204.190 www.canva.com
-95.182.120.241 www.canva.com
-
-
-# Intel  (замены из первого)
-45.155.204.190 www.intel.com
-95.182.120.241 www.intel.com
-
-
-# Dell  (замены из первого)
-45.155.204.190 www.dell.com
-95.182.120.241 www.dell.com
-
-
-# TikTok (в первом нет — оставлено как было)
-144.31.14.104 www.tiktok.com
-
-
-# Archive.org  (замены из первого)
-45.155.204.190 web.archive.org
-95.182.120.241 web.archive.org
-
-
-# NVIDIA  (замены из первого)
-45.155.204.190 developer.nvidia.com
-95.182.120.241 developer.nvidia.com
-
-
-# Parsec  (замены из первого)
-45.155.204.190 builds.parsec.app
-95.182.120.241 builds.parsec.app
-
-
-# Tria.ge  (замены из первого)
-45.155.204.190 tria.ge
-95.182.120.241 tria.ge
-
-
-# Qwant  (замены из первого)
-45.155.204.190 www.qwant.com
-95.182.120.241 www.qwant.com
-
-
-# guidedhacking.com  (замены из первого)
-45.155.204.190 guidedhacking.com
-95.182.120.241 guidedhacking.com
-45.155.204.190 www.guidedhacking.com
-95.182.120.241 www.guidedhacking.com
-
-
-# Framer  (замены из первого)
-45.155.204.190 framer.com
-95.182.120.241 framer.com
-45.155.204.190 www.framer.com
-95.182.120.241 www.framer.com
-
-
-# Autodesk  (замены из первого)
-45.155.204.190 accounts.autodesk.com
-95.182.120.241 accounts.autodesk.com
-45.155.204.190 www.autodesk.com
-95.182.120.241 www.autodesk.com
-
-
-# Pump.fun  (замены из первого)
-45.155.204.190 pump.fun
-95.182.120.241 pump.fun
-45.155.204.190 frontend-api-v3.pump.fun
-95.182.120.241 frontend-api-v3.pump.fun
-45.155.204.190 images.pump.fun
-95.182.120.241 images.pump.fun
-45.155.204.190 swap-api.pump.fun
-95.182.120.241 swap-api.pump.fun
-
-
-# Truth Social  (замены из первого)
-45.155.204.190 truthsocial.com
-95.182.120.241 truthsocial.com
-45.155.204.190 static-assets-1.truthsocial.com
-95.182.120.241 static-assets-1.truthsocial.com
-
-
-# Elgato  (замены из первого)
-45.155.204.190 www.elgato.com
-95.182.120.241 www.elgato.com
-
-
-# Imgur  (замены из первого)
-45.155.204.190 api.imgur.com
-95.182.120.241 api.imgur.com
-
-
-# Broadcom (совпадение — заменено из первого)
-45.155.204.190 profile.broadcom.com
-95.182.120.241 profile.broadcom.com
-
 
 # Discord(Finland Voice-Chat servers)  (оставлено как в исходных — в первом те же IP)
 104.25.158.178 finland10000.discord.media
@@ -763,6 +260,206 @@
 104.25.158.178 finland10197.discord.media
 104.25.158.178 finland10198.discord.media
 104.25.158.178 finland10199.discord.media
+
+### dns.malw.link: hosts file
+# Последнее обновление: 11 октября 2026
+
+185.31.40.18 test.dns.malw.link
+130.255.77.28 ntc.party
+179.254.166.171 game.clashroyaleapp.com
+164.5.224.81 gamea.clashofclans.com
+179.254.166.174 game.brawlstarsgame.com
+179.254.166.171 game.mocogame.com
+57.144.248.34 instagram.com
+57.144.248.34 www.instagram.com
+57.144.248.34 b.i.instagram.com
+57.144.248.34 z-p42-chat-e2ee-ig.facebook.com
+57.144.248.34 help.instagram.com
+
+# Microsoft
+143.20.64.55 copilot.microsoft.com
+143.20.64.55 sydney.bing.com
+143.20.64.55 edgeservices.bing.com
+143.20.64.55 rewards.bing.com
+143.20.64.55 xsts.auth.xboxlive.com
+143.20.64.55 xgpuwebf2p.gssv-play-prod.xboxlive.com
+143.20.64.55 xgpuweb.gssv-play-prod.xboxlive.com
+
+# Spotify
+143.20.64.55 api.spotify.com
+143.20.64.55 login5.spotify.com
+143.20.64.55 encore.scdn.co
+143.20.64.55 gew1-spclient.spotify.com
+143.20.64.55 spclient.wg.spotify.com
+143.20.64.55 api-partner.spotify.com
+143.20.64.55 aet.spotify.com
+143.20.64.55 www.spotify.com
+143.20.64.55 accounts.spotify.com
+143.20.64.55 open.spotify.com
+143.20.64.55 accounts.scdn.co
+143.20.64.55 gew1-dealer.spotify.com
+143.20.64.55 www-growth.scdn.co
+
+# GitHub Copilot
+143.20.64.55 api.github.com
+143.20.64.55 api.individual.githubcopilot.com
+143.20.64.55 proxy.individual.githubcopilot.com
+
+# JetBrains
+143.20.64.55 datalore.jetbrains.com
+143.20.64.55 plugins.jetbrains.com
+143.20.64.55 download.jetbrains.com
+143.20.64.55 api.jetbrains.ai
+143.20.64.55 account.jetbrains.com
+
+# ElevenLabs
+143.20.64.55 elevenlabs.io
+143.20.64.55 api.us.elevenlabs.io
+143.20.64.55 elevenreader.io
+143.20.64.55 api.elevenlabs.io
+143.20.64.55 help.elevenlabs.io
+
+# Grok
+143.20.64.55 grok.com
+143.20.64.55 accounts.x.ai
+143.20.64.55 assets.grok.com
+
+# Tidal
+143.20.64.55 api.tidal.com
+143.20.64.55 listen.tidal.com
+143.20.64.55 login.tidal.com
+143.20.64.55 auth.tidal.com
+143.20.64.55 link.tidal.com
+143.20.64.55 dd.tidal.com
+143.20.64.55 resources.tidal.com
+143.20.64.55 images.tidal.com
+143.20.64.55 geolocation.onetrust.com
+143.20.64.55 api.squareup.com
+143.20.64.55 api-global.squareup.com
+
+# Supercell
+143.20.64.55 cdn.id.supercell.com
+143.20.64.55 security.id.supercell.com
+143.20.64.55 accounts.supercell.com
+143.20.64.55 game-assets.clashroyaleapp.com
+143.20.64.55 game-assets.clashofclans.com
+143.20.64.55 clashofclans.inbox.supercell.com
+143.20.64.55 game-assets.brawlstarsgame.com
+143.20.64.55 store.supercell.com
+
+# DeepL
+143.20.64.55 deepl.com
+143.20.64.55 www.deepl.com
+143.20.64.55 www2.deepl.com
+143.20.64.55 login-wall.deepl.com
+143.20.64.55 w.deepl.com
+143.20.64.55 s.deepl.com
+143.20.64.55 dict.deepl.com
+143.20.64.55 ita-free.www.deepl.com
+143.20.64.55 write-free.www.deepl.com
+143.20.64.55 experimentation.deepl.com
+143.20.64.55 experimentation-grpc.deepl.com
+143.20.64.55 ita-free.app.deepl.com
+143.20.64.55 shield.deepl.com
+143.20.64.55 ott.deepl.com
+143.20.64.55 api-free.deepl.com
+143.20.64.55 backend.deepl.com
+143.20.64.55 clearance.deepl.com
+143.20.64.55 errortracking.deepl.com
+143.20.64.55 auth.deepl.com
+143.20.64.55 oneshot-free.www.deepl.com
+143.20.64.55 checkout.www.deepl.com
+143.20.64.55 gtm.deepl.com
+143.20.64.55 voice-proxy.www.deepl.com
+
+# Deezer
+143.20.64.55 deezer.com
+143.20.64.55 www.deezer.com
+143.20.64.55 payment.deezer.com
+
+# Weather.com
+143.20.64.55 weather.com
+143.20.64.55 upsx.weather.com
+
+# Google
+179.254.166.174 api.fitbit.com
+179.254.166.174 fitbit-pa.googleapis.com
+179.254.166.174 fitbitvestibuleshim-pa.googleapis.com
+179.254.166.174 fitbit.google.com
+179.254.166.174 gemini.google.com
+179.254.166.174 aistudio.google.com
+179.254.166.174 generativelanguage.googleapis.com
+179.254.166.174 aitestkitchen.withgoogle.com
+179.254.166.174 aisandbox-pa.googleapis.com
+179.254.166.174 webchannel-alkalimakersuite-pa.clients6.google.com
+179.254.166.174 alkalimakersuite-pa.clients6.google.com
+179.254.166.174 assistant-s3-pa.googleapis.com
+179.254.166.174 proactivebackend-pa.googleapis.com
+179.254.166.174 robinfrontend-pa.googleapis.com
+179.254.166.174 o.pki.goog
+179.254.166.174 labs.google
+179.254.166.174 notebooklm.google.com
+179.254.166.174 jules.google.com
+179.254.166.174 stitch.withgoogle.com
+
+# Claude
+143.20.64.55 claude.ai
+143.20.64.55 console.anthropic.com
+143.20.64.55 api.anthropic.com
+143.20.64.55 platform.claude.com
+143.20.64.55 a.claude.ai
+
+# Linear
+143.20.64.55 linear.app
+143.20.64.55 client-api.linear.app
+143.20.64.55 static.linear.app
+143.20.64.55 constellation.linear.app
+143.20.64.55 uploads.linear.app
+143.20.64.55 public.linear.app
+143.20.64.55 s.linear.app
+
+
+# Notion
+143.20.64.55 www.notion.so
+143.20.64.55 calendar.notion.so
+143.20.64.55 app.notion.com
+
+# Canva
+143.20.64.55 www.canva.com
+143.20.64.55 content-management-files.canva.com
+143.20.64.55 static.canva.com
+
+# TikTok
+217.60.179.6 www.tiktok.com
+
+# Web Archive
+143.20.64.55 web.archive.org
+
+# NVIDIA
+143.20.64.55 developer.nvidia.com
+
+# Parsec
+143.20.64.55 builds.parsec.app
+
+# Truth Social
+143.20.64.55 truthsocial.com
+143.20.64.55 static-assets-1.truthsocial.com
+
+# Imgur
+143.20.64.55 api.imgur.com
+
+# Dyson
+143.20.64.55 dyson.com
+143.20.64.55 www.dyson.com
+143.20.64.55 www.dyson.fr
+
+# Patreon
+217.60.179.6 patreon.com
+143.20.64.55 www.patreon.com
+
+
+### dns.malw.link: end hosts file
+
 # Блокировка
 
 0.0.0.0 ic.adobe.io
@@ -47241,3 +46938,6 @@
 0.0.0.0 zz.cqcounter.com
 0.0.0.0 zz3r0.com
 0.0.0.0 zyvexor-rise-ai-soft.com
+
+
+
