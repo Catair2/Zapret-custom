@@ -1,17 +1,17 @@
 ﻿# Osu
-#77.223.98.115 spectator.osu.ppy.sh m1.ppy.sh m2.ppy.sh m3.ppy.sh bm11.osu.ppy.sh bm14.osu.ppy.sh
-#beatmap servers
+# 77.223.98.115 spectator.osu.ppy.sh m1.ppy.sh m2.ppy.sh m3.ppy.sh bm11.osu.ppy.sh bm14.osu.ppy.sh
+# Beatmap servers
 2.58.104.1 bm4.ppy.sh
 2.58.104.2 bm5.ppy.sh
 2.58.104.3 bm6.ppy.sh
 2.58.104.4 bm7.ppy.sh
 2.58.104.5 bm10.ppy.sh
 2.58.104.6 bm11.ppy.sh
-#game updates
+# Game updates
 2.58.104.7 m1.ppy.sh
 2.58.104.8 m2.ppy.sh
 2.58.104.9 m3.ppy.sh
-#others
+# Others
 2.58.104.11 notify.ppy.sh
 2.58.104.12 assets.ppy.sh
 2.58.104.13 a.ppy.sh
@@ -22,7 +22,7 @@
 2.58.104.18 auth.ppy.sh
 2.58.104.19 sentry.ppy.sh
 2.58.104.20 auth-files.ppy.sh
-#lazer multi
+# Lazer multi
 77.223.98.115 spectator.ppy.sh
 # End of osu
 
