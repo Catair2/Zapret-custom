@@ -1,4 +1,7 @@
 domain.example.abc
+yostar-oversea-launcher-logging.ap-southeast-1.log.aliyuncs.com
+api-launcher-en.yo-star.com
+launcher-pkg-ark-en.yo-star.com
 yostar-oversea-netsdk-logging.ap-southeast-1.log.aliyuncs.com
 yostar-oversea-client-logging.ap-southeast-1.log.aliyuncs.com
 ap-southeast-1.log.aliyuncs.com.ap-southeast-1.log.aliyuncs.com
