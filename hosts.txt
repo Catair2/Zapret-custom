@@ -1,5 +1,5 @@
 ﻿# Osu
-# 77.223.98.115 spectator.osu.ppy.sh m1.ppy.sh m2.ppy.sh m3.ppy.sh bm11.osu.ppy.sh bm14.osu.ppy.sh
+#77.223.98.115 spectator.osu.ppy.sh m1.ppy.sh m2.ppy.sh m3.ppy.sh bm11.osu.ppy.sh bm14.osu.ppy.sh
 #beatmap servers
 2.58.104.1 bm4.ppy.sh
 2.58.104.2 bm5.ppy.sh
