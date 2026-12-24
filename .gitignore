@@ -12,3 +12,8 @@
 
 # Superseded by built-in rules in general (ALT12 CUSTOM).bat
 /ds/lists/ipset-game-user.txt
+
+# Guilty Gear Strive network diagnostics
+/ggst-live-network.ps1
+/ggst-network-monitor.ps1
+/ggst-network-snapshot.log
