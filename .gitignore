@@ -1,0 +1,14 @@
+# Endfield diagnostics: copied logs and temporary network checks
+/endfield-logs/
+/endfield-live-network.ps1
+/endfield-network-check.ps1
+/endfield-port-check.py
+/check-zapret-state.ps1
+/system-hosts-current.txt
+
+# Temporary strategy-switching diagnostics
+/ds/utils/endfield-alt11-*.txt
+/ds/utils/set-zapret-strategy.ps1
+
+# Superseded by built-in rules in general (ALT12 CUSTOM).bat
+/ds/lists/ipset-game-user.txt
