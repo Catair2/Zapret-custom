@@ -1,5 +1,8 @@
 # Endfield diagnostics: copied logs and temporary network checks
 /endfield-logs/
+/endfield-current-logs/
+/Player.log
+/Player-prev.log
 /endfield-live-network.ps1
 /endfield-network-check.ps1
 /endfield-port-check.py
