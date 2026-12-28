@@ -17,7 +17,7 @@ Config fields (local-config.json):
   no_h2       : true = disable HTTP/2 media multiplexing (used only with TLS)
   pool_size   : idle WebSocket pool size for direct DCs
 
-After editing local-config.json restart via ds/service.bat -> 4 -> Disable -> Enable.
+After editing local-config.json restart via bypass/service.bat -> 4 -> Disable -> Enable.
 Logs (tg-ws-proxy.log, stdout.log) are written next to the exe and ignored by git.
 
 Telegram Desktop setup: Settings -> Advanced -> Connection type -> Proxy -> MTProto
