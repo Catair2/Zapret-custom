@@ -3,4 +3,5 @@ api.epicgames.dev
 prod-match-ggst-game.guiltygear.com
 beyond-euandus.gryphline.com
 beyond-asiapacific.gryphline.com
+www.kimi.ai
 
