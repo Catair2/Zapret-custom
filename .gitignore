@@ -12,14 +12,14 @@
 /system-hosts-current.txt
 
 # Temporary strategy-switching diagnostics
-/ds/utils/endfield-alt11-*.txt
-/ds/utils/set-zapret-strategy.ps1
+/bypass/utils/endfield-alt11-*.txt
+/bypass/utils/set-zapret-strategy.ps1
 
 # TG WS Proxy bundled build (config and exe tracked, runtime logs ignored)
-/ds/tg-ws-proxy/*.log
+/bypass/tg-ws-proxy/*.log
 
 # Superseded by built-in rules in general (ALT12 CUSTOM).bat
-/ds/lists/ipset-game-user.txt
+/bypass/lists/ipset-game-user.txt
 
 # Guilty Gear Strive network diagnostics
 /ggst-live-network.ps1
