@@ -91,14 +91,9 @@ start "zapret: %~n0" /min "%BIN%winws2.exe" --wf-tcp-out=80,443,2053,2083,2087,2
 
 --name="Endfield TCP" ^
 --filter-tcp=8080,8081,10012,30000,32000,40000 ^
---out-range=-n2 ^
---payload=tls_client_hello ^
---lua-desync=fake:blob=stun2:tcp_ts=-600000:repeats=6 ^
---lua-desync=fake:blob=tls_sferum:tcp_ts=-600000:repeats=6 ^
---payload=http_req ^
---lua-desync=fake:blob=tls_sferum:tcp_ts=-600000:repeats=6 ^
---payload=unknown ^
---lua-desync=fake:blob=tls_sferum:ip_autottl=2,1-12:repeats=6:payload=all ^
+--out-range=-n6 ^
+--payload=all ^
+--lua-desync=fake:blob=tls_sferum:ip_ttl=5:tcp_ts=-600000:repeats=8:payload=all ^
 --new ^
 
 --name="Endfield UDP" ^
