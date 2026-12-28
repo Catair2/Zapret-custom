@@ -1,9 +1,11 @@
-TG WS Proxy (Flowseal/tg-ws-proxy) bundled build for Zapret service.bat menu item 4.
+TG WS Proxy (Flowseal/tg-ws-proxy) --onedir build for Zapret service.bat menu item 4.
 Source: https://github.com/Flowseal/tg-ws-proxy (MIT, see LICENSE)
-Entry point built: run_local.py (PyInstaller --onefile --noconsole, includes Python runtime and dependencies).
+Built with PyInstaller --onedir --noconsole: Python and dependencies live in _internal\.
+Unlike --onefile builds, it does NOT unpack anything into %TEMP% and starts a single process.
 
 Files:
-- tg-ws-proxy.exe   : standalone bridge (no Python installation needed on target PC)
+- tg-ws-proxy.exe   : standalone bridge entry point (no Python needed on target PC)
+- _internal\       : bundled Python runtime and libraries (do not delete)
 - local-config.json : configuration read by tg-ws-proxy.exe next to itself
 
 Config fields (local-config.json):
@@ -15,8 +17,8 @@ Config fields (local-config.json):
   no_h2       : true = disable HTTP/2 media multiplexing (used only with TLS)
   pool_size   : idle WebSocket pool size for direct DCs
 
-After editing local-config.json restart the proxy via ds/service.bat -> 4 -> Disable -> Enable.
-Runtime logs (tg-ws-proxy.log, stdout.log) are written next to the exe and ignored by git.
+After editing local-config.json restart via ds/service.bat -> 4 -> Disable -> Enable.
+Logs (tg-ws-proxy.log, stdout.log) are written next to the exe and ignored by git.
 
 Telegram Desktop setup: Settings -> Advanced -> Connection type -> Proxy -> MTProto
   Server: 127.0.0.1, Port: 1443, Secret: dd<secret from local-config.json>
