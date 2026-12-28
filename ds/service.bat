@@ -235,20 +235,20 @@ goto menu
 :tg_proxy_enable
 chcp 65001 > nul
 cls
-for %%I in ("%~dp0..\tools\tg-ws-proxy") do set "TG_DIR=%%~fI"
+set "TG_DIR=%~dp0tg-ws-proxy"
 
-if not exist "!TG_DIR!\run_local.py" (
+if not exist "!TG_DIR!\tg-ws-proxy.exe" (
     call :PrintRed "TG WS Proxy not found at !TG_DIR!"
-    echo Expected folder: !TG_DIR!
+    echo Expected file: !TG_DIR!\tg-ws-proxy.exe
     pause
     goto menu
 )
 
 :: Stop standalone bridge copies before starting via the scheduled task
-powershell -NoProfile -Command "Get-CimInstance Win32_Process | Where-Object { $_.Name -like 'python*' -and $_.CommandLine -and $_.CommandLine.Trim().EndsWith('run_local.py') } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }" >nul 2>&1
+powershell -NoProfile -Command "Get-CimInstance Win32_Process | Where-Object { $_.Name -eq 'tg-ws-proxy.exe' -or ($_.Name -like 'python*' -and $_.CommandLine -and $_.CommandLine.Trim().EndsWith('run_local.py')) } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }" >nul 2>&1
 timeout /t 2 /nobreak >nul
 
-schtasks /Create /TN "TgWsProxy" /TR "\"!TG_DIR!\.venv\Scripts\pythonw.exe\" \"!TG_DIR!\run_local.py\"" /SC ONLOGON /F
+schtasks /Create /TN "TgWsProxy" /TR "\"!TG_DIR!\tg-ws-proxy.exe\"" /SC ONLOGON /F
 if errorlevel 1 (
     call :PrintRed "Failed to create TgWsProxy scheduled task."
     pause
@@ -262,6 +262,8 @@ call :tg_proxy_status
 if /i "!TgProxyStatus!"=="running" (
     call :PrintGreen "Telegram Proxy enabled and running on 127.0.0.1:1443."
     echo Autostart on Windows logon is enabled.
+    for /f "delims=" %%L in ('powershell -NoProfile -Command "$c = Get-Content '!TG_DIR!\local-config.json' -Raw ^| ConvertFrom-Json; Write-Output ('tg://proxy?server=' + $c.host + '&port=' + $c.port + '&secret=dd' + $c.secret)"') do start "" "%%L"
+    echo Confirm proxy connection in the Telegram window if it asks.
 ) else (
     call :PrintYellow "Task created, but port 1443 is not listening yet. Check !TG_DIR!\stdout.log"
 )
@@ -274,7 +276,7 @@ chcp 65001 > nul
 cls
 
 schtasks /End /TN "TgWsProxy" >nul 2>&1
-powershell -NoProfile -Command "Get-CimInstance Win32_Process | Where-Object { $_.Name -like 'python*' -and $_.CommandLine -and $_.CommandLine.Trim().EndsWith('run_local.py') } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }" >nul 2>&1
+powershell -NoProfile -Command "Get-CimInstance Win32_Process | Where-Object { $_.Name -eq 'tg-ws-proxy.exe' -or ($_.Name -like 'python*' -and $_.CommandLine -and $_.CommandLine.Trim().EndsWith('run_local.py')) } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }" >nul 2>&1
 schtasks /Delete /TN "TgWsProxy" /F >nul 2>&1
 timeout /t 1 /nobreak >nul
 

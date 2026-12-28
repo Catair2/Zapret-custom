@@ -1,0 +1,12 @@
+{
+  "host": "127.0.0.1",
+  "port": 1443,
+  "secret": "731b07c6545416756cb1f1ebe14c3f47",
+  "no_cfproxy": false,
+  "dc_ip": [
+    "4:149.154.167.220"
+  ],
+  "pool_size": 4,
+  "no_h2": true,
+  "no_secure": true
+}

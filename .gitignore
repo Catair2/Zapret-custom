@@ -15,6 +15,9 @@
 /ds/utils/endfield-alt11-*.txt
 /ds/utils/set-zapret-strategy.ps1
 
+# TG WS Proxy bundled build (config and exe tracked, runtime logs ignored)
+/ds/tg-ws-proxy/*.log
+
 # Superseded by built-in rules in general (ALT12 CUSTOM).bat
 /ds/lists/ipset-game-user.txt
 
