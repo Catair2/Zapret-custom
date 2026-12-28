@@ -68,6 +68,7 @@ call :game_switch_status
 call :youtube_ws_status
 call :check_updates_switch_status
 call :get_strategy_name
+call :tg_proxy_status
 
 set "menu_choice=null"
 
@@ -85,42 +86,44 @@ if errorlevel 1 (
 )
 echo      2. Remove Services
 echo      3. Check Status
+echo      4. Telegram Proxy         [!TgProxyStatus!]
 echo.
 echo   :: SETTINGS
-echo      4. Game Filter            [!GameFilterStatus!]
-echo      5. IPSet Filter           [!IPsetStatus!]
-echo      6. Auto-Update Check      [!CheckUpdatesStatus!]
-echo      7. YouTube WS             [!YoutubeWSMode!]
-echo      8. Replace Active Fakes
+echo      5. Game Filter            [!GameFilterStatus!]
+echo      6. IPSet Filter           [!IPsetStatus!]
+echo      7. Auto-Update Check      [!CheckUpdatesStatus!]
+echo      8. YouTube WS             [!YoutubeWSMode!]
+echo      9. Replace Active Fakes
 echo.
 echo   :: UPDATES
-echo      9. Update IPSet List
-echo      10. Update Hosts File
-echo      11. Check for Updates
+echo      10. Update IPSet List
+echo      11. Update Hosts File
+echo      12. Check for Updates
 echo.
 echo   :: TOOLS
-echo      12. Run Diagnostics
-echo      13. Run Tests
+echo      13. Run Diagnostics
+echo      14. Run Tests
 echo.
 echo   ----------------------------------------
 echo      0. Exit
 echo.
 
-set /p "menu_choice=   Select option (0-13): "
+set /p "menu_choice=   Select option (0-14): "
 
 if "%menu_choice%"=="1" goto service_install
 if "%menu_choice%"=="2" goto service_remove
 if "%menu_choice%"=="3" goto service_status
-if "%menu_choice%"=="4" goto game_switch
-if "%menu_choice%"=="5" goto ipset_switch
-if "%menu_choice%"=="6" goto check_updates_switch
-if "%menu_choice%"=="7" goto youtube_ws_switch
-if "%menu_choice%"=="8" goto replace_active_fakes
-if "%menu_choice%"=="9" goto ipset_update
-if "%menu_choice%"=="10" goto hosts_update
-if "%menu_choice%"=="11" goto service_check_updates
-if "%menu_choice%"=="12" goto service_diagnostics
-if "%menu_choice%"=="13" goto run_tests
+if "%menu_choice%"=="4" goto tg_proxy_switch
+if "%menu_choice%"=="5" goto game_switch
+if "%menu_choice%"=="6" goto ipset_switch
+if "%menu_choice%"=="7" goto check_updates_switch
+if "%menu_choice%"=="8" goto youtube_ws_switch
+if "%menu_choice%"=="9" goto replace_active_fakes
+if "%menu_choice%"=="10" goto ipset_update
+if "%menu_choice%"=="11" goto hosts_update
+if "%menu_choice%"=="12" goto service_check_updates
+if "%menu_choice%"=="13" goto service_diagnostics
+if "%menu_choice%"=="14" goto run_tests
 if "%menu_choice%"=="0" exit /b
 goto menu
 
@@ -175,7 +178,113 @@ if !errorlevel!==0 (
 ) else (
     call :PrintRed "Bypass (winws2.exe) is NOT running."
 )
+echo:
 
+call :tg_proxy_status
+schtasks /Query /TN "TgWsProxy" >nul 2>&1
+set "tgProxyTaskExists=!errorlevel!"
+if /i "!TgProxyStatus!"=="running" (
+    if "!tgProxyTaskExists!"=="0" (
+        call :PrintGreen "Telegram Proxy (tg-ws-proxy) is RUNNING on 127.0.0.1:1443 (autostart task enabled)."
+    ) else (
+        call :PrintGreen "Telegram Proxy (tg-ws-proxy) is RUNNING on 127.0.0.1:1443 (started manually, autostart task not installed)."
+    )
+) else if "!tgProxyTaskExists!"=="0" (
+    call :PrintRed "Telegram Proxy (tg-ws-proxy) autostart task is installed, but proxy is NOT running."
+) else (
+    call :PrintRed "Telegram Proxy (tg-ws-proxy) is NOT running (not installed)."
+)
+
+pause
+goto menu
+
+
+:: TG WS PROXY (TELEGRAM) ==============
+:tg_proxy_status
+set "TgProxyStatus=stopped"
+schtasks /Query /TN "TgWsProxy" >nul 2>&1
+if not errorlevel 1 set "TgProxyStatus=installed (not running)"
+powershell -NoProfile -Command "if (Get-NetTCPConnection -LocalPort 1443 -State Listen -ErrorAction SilentlyContinue) { exit 0 } else { exit 1 }" >nul 2>&1
+if not errorlevel 1 set "TgProxyStatus=running"
+exit /b 0
+
+
+:tg_proxy_switch
+chcp 65001 > nul
+cls
+call :tg_proxy_status
+
+echo.
+echo   Telegram Proxy (TG WS Proxy, 127.0.0.1:1443)
+echo   Status: !TgProxyStatus!
+echo.
+echo   ----------------------------------------
+echo      1. Enable  (install autostart task and start)
+echo      2. Disable (stop proxy and remove autostart task)
+echo      0. Back
+echo.
+
+set "TGProxyChoice="
+set /p "TGProxyChoice=Select option (0-2, default: 0): "
+if "!TGProxyChoice!"=="" set "TGProxyChoice=0"
+if "!TGProxyChoice!"=="1" goto tg_proxy_enable
+if "!TGProxyChoice!"=="2" goto tg_proxy_disable
+goto menu
+
+
+:tg_proxy_enable
+chcp 65001 > nul
+cls
+for %%I in ("%~dp0..\tools\tg-ws-proxy") do set "TG_DIR=%%~fI"
+
+if not exist "!TG_DIR!\run_local.py" (
+    call :PrintRed "TG WS Proxy not found at !TG_DIR!"
+    echo Expected folder: !TG_DIR!
+    pause
+    goto menu
+)
+
+:: Stop standalone bridge copies before starting via the scheduled task
+powershell -NoProfile -Command "Get-CimInstance Win32_Process | Where-Object { $_.Name -like 'python*' -and $_.CommandLine -and $_.CommandLine.Trim().EndsWith('run_local.py') } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }" >nul 2>&1
+timeout /t 2 /nobreak >nul
+
+schtasks /Create /TN "TgWsProxy" /TR "\"!TG_DIR!\.venv\Scripts\pythonw.exe\" \"!TG_DIR!\run_local.py\"" /SC ONLOGON /F
+if errorlevel 1 (
+    call :PrintRed "Failed to create TgWsProxy scheduled task."
+    pause
+    goto menu
+)
+
+schtasks /Run /TN "TgWsProxy"
+timeout /t 4 /nobreak >nul
+
+call :tg_proxy_status
+if /i "!TgProxyStatus!"=="running" (
+    call :PrintGreen "Telegram Proxy enabled and running on 127.0.0.1:1443."
+    echo Autostart on Windows logon is enabled.
+) else (
+    call :PrintYellow "Task created, but port 1443 is not listening yet. Check !TG_DIR!\stdout.log"
+)
+pause
+goto menu
+
+
+:tg_proxy_disable
+chcp 65001 > nul
+cls
+
+schtasks /End /TN "TgWsProxy" >nul 2>&1
+powershell -NoProfile -Command "Get-CimInstance Win32_Process | Where-Object { $_.Name -like 'python*' -and $_.CommandLine -and $_.CommandLine.Trim().EndsWith('run_local.py') } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }" >nul 2>&1
+schtasks /Delete /TN "TgWsProxy" /F >nul 2>&1
+timeout /t 1 /nobreak >nul
+
+call :tg_proxy_status
+if /i "!TgProxyStatus!"=="stopped" (
+    call :PrintGreen "Telegram Proxy disabled and stopped."
+) else (
+    call :PrintYellow "Proxy is still running (status: !TgProxyStatus!)."
+)
+echo Note: if Telegram stops connecting, turn proxy OFF in Telegram settings (Advanced - Connection type).
 pause
 goto menu
 
