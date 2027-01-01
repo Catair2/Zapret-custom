@@ -63,6 +63,15 @@ start "zapret: %~n0" /min "%BIN%winws2.exe" --wf-tcp-out=80,443,2053,2083,2087,2
 --lua-desync=hostfakesplit:host=www.google.com:tcp_ts=-600000:ip_id=zero ^
 --new ^
 
+--name="GearUP" ^
+--filter-tcp=80,443 ^
+--hostlist-domains=gearupportal.com --hostlist-domains=guinfra.com --hostlist-domains=gearupbooster.com ^
+--out-range=-n3 ^
+--payload=tls_client_hello ^
+--lua-desync=fake:blob=tls_sferum:tcp_ts=-600000:tcp_seq=-10000:repeats=6 ^
+--lua-desync=multisplit:pos=sni ^
+--new ^
+
 --name="Domain TLS" ^
 --filter-tcp=80,443 ^
 --hostlist="%LISTS%list-general.txt"         --hostlist="%LISTS%list-general-user.txt" ^
